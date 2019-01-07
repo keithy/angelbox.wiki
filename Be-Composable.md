@@ -28,6 +28,7 @@ The new scheme allows us to present the user with a set of options to choose fro
 # .
 # ( Lines starting with a single '# ' are removed completely. )
 # ( Whitespace is trimmed. )
+# ( \ continuation lines are joined. )
 
 COMPOSE_FILE=\
     common.yml:\
