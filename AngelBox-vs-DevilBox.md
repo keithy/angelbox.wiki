@@ -6,7 +6,7 @@
     * e.g. MYSQL_SERVER=yobasystems/alpine-mariadb:armhf #supports arm
 ----
 * D: MySQL/PG Data directory has version appended to it - ${HOST_PATH_MYSQL_DATADIR}/${MYSQL_SERVER}
+* A: MySQL/PG Data directory is set by the user. - ${HOST_PATH_MYSQL_DATADIR}
     * Since AngelBox is oriented towards deployment, switching between database versions will be less frequent and managed more closely by the user.
     * If an alternative setup is required, then duplicate the whole of AngelBox to provide a second installation.
-* A: MySQL/PG Data directory is set by the user. - ${HOST_PATH_MYSQL_DATADIR}
 ----
