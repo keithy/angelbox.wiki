@@ -1,8 +1,8 @@
-Curiously `docker-compose` lacks an obvious feature - compose-ability!
+Curiously `docker-compose` lacks an obvious feature - composability!
 
-Composeability is just about acheivable using the `.env` file to set COMPOSE_FILE to a list of files. The default `docker-compose.yml:docker-compose.override.yml` can be replaced by a list, making docker-compose theoretically composeable.
+Composability is just about achievable using the `.env` file to set COMPOSE_FILE to a list of files. The default `docker-compose.yml:docker-compose.override.yml` can be replaced by a list, making docker-compose theoretically composable.
 
-However, as usual, what docker provides in terms of usefulness, it throws away in terms of readability of the code used to get there. For those of us who know the value of readability, and its positive contribution to maintainability and sanity, we propose a way to solve the problem:
+However, as usual, what docker provides in usefulness, it throws away in terms of readability of the code used to get there. For those of us who know the value of readability, and its positive contribution to maintainability and sanity, we propose a way to solve the problem:
 
 The simplest idea that could possibly work - a pre-processor for the docker-compose `.env` file.
 
