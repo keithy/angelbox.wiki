@@ -14,3 +14,26 @@ docker-compose-use example_server.env
 Docker-compose is great for publishing a set of collaborating servers, but out of the box it's only expecting one docker-compose.yml file. For anything vaguely complex that offers the users some choice it is never enough.
 
 The new scheme allows us to present the user with a set of options to choose from, examples, test/production/development configurations etc. And we can make docker-compose composable!
+
+#### Example: 
+```
+# This is an example server configuration
+# .
+# To use this run:
+# .
+# > ./docker-compose-use example_server.env
+# .
+# Which will turn this file into a .env file ready for
+# docker-compose to use as the default set of containers
+# .
+# ( Lines starting with a single '# ' are removed completely. )
+# ( Whitespace is trimmed. )
+
+COMPOSE_FILE=\
+    common.yml:\
+    base/mariaDB.yml:\
+#   base/postgres.yml:\
+    phpfpm/phpfpm.yml:\
+#   nginx.yml:\
+    openresty.yml
+```
