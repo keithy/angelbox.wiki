@@ -10,3 +10,5 @@
     * Since AngelBox is oriented towards deployment, switching between database versions will be less frequent and managed more closely by the user.
     * If an alternative setup is required, then duplicate the whole of AngelBox to provide a second installation.
 ----
+* D: ${LOCAL_LISTEN_ADDR}${HOST_PORT_MYSQL}
+* A: ${HOST_MYSQL}
