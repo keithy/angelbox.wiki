@@ -37,3 +37,7 @@ COMPOSE_FILE=\
 #   nginx.yml:\
     openresty.yml
 ```
+#### resulting .env
+```
+COMPOSE_FILE=common.yml:base/mariaDB.yml:phpfpm/phpfpm.yml:openresty.yml
+```
