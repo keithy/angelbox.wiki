@@ -3,5 +3,5 @@
 ```
 > box
 > dc exec resty sh
-> usr/local/openresty/bin/openresty -t
+> /usr/local/openresty/bin/openresty -t
 ```
